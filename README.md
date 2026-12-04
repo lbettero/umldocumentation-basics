@@ -40,4 +40,4 @@ PlantUML syntax checking uses a local installation when available. No public ren
 - `references/`: documentation, UML and requirements discovery guidance.
 - `scripts/inventory.py`: optional source inventory helper.
 
-Version: **1.0.0**. Platform independence describes the instructions, not a guarantee that every host has been tested. Applying the skill does not authorize commits, releases or publication.
+Version: **1.0.1**. Platform independence describes the instructions, not a guarantee that every host has been tested. Applying the skill does not authorize commits, releases or publication.

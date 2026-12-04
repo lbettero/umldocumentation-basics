@@ -2,7 +2,7 @@
 name: umldocumentation-basics
 description: Conduct requirements interviews, define scope, MVP and stages, and maintain versioned documentation. Analyze existing code for requirements, detailed use cases, modular documentation and PlantUML sources while separating observed behavior, confirmed decisions, proposals and gaps.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 
@@ -68,3 +68,9 @@ Choose sequence for temporal collaboration, state diagrams for transitions/invar
 Use local PlantUML to check syntax when available; inspect rendered diagrams if generated. Distinguish structural review, compilation and visual inspection. For source-only tasks, unrendered source is acceptable with a disclosed limitation. Do not send private diagrams/code to public renderers, install tools, or execute production merely to document without appropriate authorization.
 
 Report files, real coverage, gaps, pending decisions and actual checks. Invocation does not authorize autonomous monitoring, scheduling, commits, publication, releases or external messages.
+
+## Authorship and sources
+
+- Original authorship and maintenance are not declared in the available project documentation.
+- The [editorial standard](https://github.com/lbettero/padronizar-skills/tree/v1.0.1) guided this revision, prepared with Codex.
+- The [documentation guide](references/documentation.md) defines artifact structure and traceability. The [PlantUML guide](references/plantuml.md) defines diagram conventions.
